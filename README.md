@@ -10,6 +10,6 @@ Je crée des petits outils, simples d'utilisation, d'installation, et les mets �
 
 ## Me soutenir
 
-Certains de mes logiciels utilisent l'intelligence artificielle, et ces traitements sont à mes frais. Un café m'aide à continuer. Merci !
+Mes logiciels sont gratuits. L'intelligence artificielle qui fait tourner certains d'entre eux, elle, a refusé de travailler gratuitement : c'est moi qui règle l'addition. Avec **1 € par mois**, moins qu'un café au comptoir, vous m'aidez à la garder de bonne humeur. Merci ! ☕
 
 <a href="https://buymeacoffee.com/masktell"><img src="cafe.png" alt="Offrez-moi un café sur Buy Me a Coffee" width="220"></a>
