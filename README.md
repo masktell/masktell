@@ -1,6 +1,6 @@
 # Bonjour 👋
 
-Je crée des logiciels et je les mets à disposition **gratuitement**.
+Je crée des petits outils, simples d'utilisation, d'installation, et les mets à disposition en libre accès.
 
 ## Mes logiciels
 
